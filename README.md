@@ -1,68 +1,172 @@
+.
 <div align="center">
-  <h1>Hi, I'm Yori Syahputra 👋</h1>
-  <p><b>Full-Stack & Systems Developer</b> — Building scalable backends, cross-platform desktop apps, and Linux utilities.</p>
+
+  <!-- Dynamic Typing Hero -->
+  <a href="https://yorisyahputra.github.io/MyPortofolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Yori+Syahputra;Full-Stack+%26+Systems+Developer;Laravel+%7C+Rust+%7C+Go+%7C+Tauri+%7C+Python;Ubuntu+XFCE+%26+LazyVim+Enthusiast" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <strong>Full-Stack &amp; Systems Developer</strong> &bull; Information Systems Student at <strong>Universitas Terbuka</strong><br />
+    Ex-Web Development Intern at <strong>PT Telkom Indonesia</strong> &bull; Building fast backends, lightweight native apps &amp; AI pipelines.
+  </p>
 
   <p>
     <a href="https://yorisyahputra.github.io/MyPortofolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
     </a>
-    <a href="https://linkedin.com/in/USERNAME_LINKEDIN_KAMU" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <a href="https://www.linkedin.com/in/yorisyahputrawisnu/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
     </a>
-    <a href="mailto:emailkamu@example.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <a href="mailto:yorisyahputra011@gmail.com">
+      <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
     </a>
   </p>
+
 </div>
 
----
+<br />
 
-### 🧑‍💻 About Me
+### Featured Projects
 
-- 🔭 Focused on **Backend Engineering (Laravel/PHP)**, **Systems & Desktop Apps (Rust, Go, Tauri)**, and **AI/Automation Pipelines (Python)**.
-- 🐧 Daily driving **Ubuntu (XFCE)** with **LazyVim** as my primary editor.
-- 🎓 Information Systems student at Universitas Terbuka & former Web Development Intern at PT Telkom Indonesia.
-- ⚡ Passionate about clean architecture, lightweight local-first tools, and minimalist UI.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">rusty-chess</h4>
+      <!-- Ganti gambar di sini -->
+      <a href="https://github.com/YoriSyahputra/rusty-chess">
+        <img src="./assets/rusty-chess.png" width="100%" alt="rusty-chess Preview" />
+      </a>
+      <p>Native Linux chess desktop suite built with immediate-mode GUI for low-overhead performance and crisp responsiveness.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=DEA584" alt="Rust" />
+        <img src="https://img.shields.io/badge/eframe%2Fegui-0D1117?style=flat-square&logo=linux&logoColor=38BDF8" alt="eframe/egui" />
+      </p>
+      <p>
+        <a href="https://github.com/YoriSyahputra/rusty-chess">
+          <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
+        </a>
+        <a href="https://github.com/YoriSyahputra/rusty-chess/releases">
+          <img src="https://img.shields.io/badge/Demo_%2F_Release-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Demo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">code-scratchpad</h4>
+      <!-- Ganti gambar di sini --> <a href="https://github.com/YoriSyahputra/code-scratchpad">
+        <img src="./assets/code-scratchpad.png" width="100%" alt="code-scratchpad Preview" />
+      </a>
+      <p>Lightweight multi-language code runner desktop app designed for rapid prototyping, snippet execution, and instant feedback.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Tauri_v2-0D1117?style=flat-square&logo=tauri&logoColor=FFC131" alt="Tauri v2" />
+        <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=DEA584" alt="Rust" />
+      </p>
+      <p>
+        <a href="https://github.com/YoriSyahputra/code-scratchpad">
+          <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
+        </a>
+        <a href="https://github.com/YoriSyahputra/code-scratchpad/releases">
+          <img src="https://img.shields.io/badge/Demo_%2F_Release-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">API-BRIDGE</h4>
+      <!-- Ganti gambar di sini -->
+      <a href="https://github.com/YoriSyahputra/API-BRIDGE">
+        <img src="./assets/api-bridge.png" width="100%" alt="API-BRIDGE Preview" />
+      </a>
+      <p>High-performance middleware API built for reliable service orchestration, request routing, and clean payload transformation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+        <img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+      </p>
+      <p>
+        <a href="https://github.com/YoriSyahputra/API-BRIDGE">
+          <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
+        </a>
+        <a href="https://yorisyahputra/github.io/MyPortofolio/">
+          <img src="https://img.shields.io/badge/Live_Demo-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Demo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">Cinematic-Pipeline</h4>
+      <!-- Ganti gambar di sini -->
+      <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline">
+        <img src="./assets/cinematic-pipeline.png" width="100%" alt="Cinematic-Pipeline Preview" />
+      </a>
+      <p>Asynchronous visual storyboard CLI powered by structured schema validation for automated AI-assisted media workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/Pydantic-0D1117?style=flat-square&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+      </p>
+      <p>
+        <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline">
+          <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
+        </a>
+        <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline#readme">
+          <img src="https://img.shields.io/badge/Docs_%2F_Demo-161B22?style=flat-square&logo=readthedocs&logoColor=38BDF8" alt="Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
-### 🛠️ Tech Stack
+### Explore More
 
-**Languages**  
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<details>
+<summary><strong>🖥️ My Daily Setup &amp; Dotfiles</strong></summary>
 
-**Frameworks & Tools**  
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Neovim](https://img.shields.io/badge/LazyVim-57A143?style=flat-square&logo=neovim&logoColor=white)
-![Linux](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+<br />
 
----
+| Component             | Setup                                                           |
+| :-------------------- | :-------------------------------------------------------------- |
+| **OS &amp; Desktop**  | Ubuntu LTS with **XFCE4** (minimal, low-RAM footprint)          |
+| **Primary Editor**    | **Neovim** (`LazyVim` distribution — keyboard-centric workflow) |
+| **Terminal Workflow** | Lightweight Linux terminal, tmux/shell aliases, Git CLI         |
+| **Focus**             | Resource-efficient engineering without heavy IDE bloat          |
 
-### 🚀 Featured Projects
+</details>
 
-| Project                                                                       | Stack                          | Description                                                                                     |
-| :---------------------------------------------------------------------------- | :----------------------------- | :---------------------------------------------------------------------------------------------- |
-| **[rusty-chess](https://github.com/YoriSyahputra/rusty-chess)**               | `Rust` `eframe/egui`           | Native Linux Chess Desktop Suite with 24 AI personalities, live move analysis, and game review. |
-| **[code-scratchpad](https://github.com/YoriSyahputra/code-scratchpad)**       | `Tauri v2` `TypeScript` `Rust` | Lightweight cross-platform multi-language code runner with CodeMirror 6 & Xterm.js.             |
-| **[API-BRIDGE](https://github.com/YoriSyahputra/API-BRIDGE)**                 | `PHP` `Laravel`                | High-performance middleware API bridge built for scalable integrations.                         |
-| **[Cinematic-Pipeline](https://github.com/YoriSyahputra/Cinematic-Pipeline)** | `Python` `Pydantic`            | Async CLI pipeline for generating structured visual storyboards.                                |
-| **[LazyVim-cheatsheet](https://github.com/YoriSyahputra/LazyVim-cheatsheet)** | `Desktop App` `CSS`            | Interactive multi-language reference guide for LazyVim workflows.                               |
+<details>
+<summary><strong>🛠️ Full Tech Stack</strong></summary>
 
----
+<br />
 
-### 📊 GitHub Stats
+- **Backend &amp; Web:**
+  `PHP` &bull; `Laravel` &bull; `Go` &bull; `TypeScript` &bull; `JavaScript` &bull; `REST API`
+- **Systems, Desktop &amp; Automation:**
+  `Rust` (`eframe`/`egui`) &bull; `Tauri v2` &bull; `Go` (`Fyne`) &bull; `Python` (`Pydantic`, `asyncio`)
+- **Database:**
+  `PostgreSQL` &bull; `MySQL` &bull; `SQLite` &bull; `Redis`
+- **Tools &amp; Environment:**
+  `Linux (Ubuntu/XFCE)` &bull; `LazyVim` &bull; `Git` &bull; `GitHub Actions` &bull; `Docker`
+
+</details>
+
+<details>
+<summary><strong>📂 More Projects</strong></summary>
+
+<br />
+
+- [**FJ-Desktop**](https://github.com/YoriSyahputra/FJ-Desktop) — Multi-OS native anti-gambling DNS sinkhole daemon &amp; Fyne GUI written in Go (zero browser extensions).
+- [**LazyVim-cheatsheet**](https://github.com/YoriSyahputra/LazyVim-cheatsheet) — Personal quick-reference keybindings and workflow guide for LazyVim.
+- [**MyPortofolio**](https://github.com/YoriSyahputra/MyPortofolio) — Personal developer portfolio hosted on GitHub Pages.
+
+</details>
+
+<br />
+
+### GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YoriSyahputra&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Yori's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoriSyahputra&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="175" src="https://streak-stats.demolab.com?user=YoriSyahputra&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E6EDF3&currStreakNum=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoriSyahputra&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&langs_count=8" alt="Top Languages" />
 </div>
