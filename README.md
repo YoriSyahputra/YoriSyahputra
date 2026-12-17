@@ -1,4 +1,3 @@
-.
 <div align="center">
 
   <!-- Dynamic Typing Hero -->
@@ -53,7 +52,8 @@
     </td>
     <td width="50%" valign="top">
       <h4 align="center">code-scratchpad</h4>
-      <!-- Ganti gambar di sini --> <a href="https://github.com/YoriSyahputra/code-scratchpad">
+      <!-- Ganti gambar di sini -->
+      <a href="https://github.com/YoriSyahputra/code-scratchpad">
         <img src="./assets/code-scratchpad.png" width="100%" alt="code-scratchpad Preview" />
       </a>
       <p>Lightweight multi-language code runner desktop app designed for rapid prototyping, snippet execution, and instant feedback.</p>
@@ -88,28 +88,29 @@
         <a href="https://github.com/YoriSyahputra/API-BRIDGE">
           <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
         </a>
-        <a href="https://yorisyahputra/github.io/MyPortofolio/">
+        <a href="https://yorisyahputra.github.io/MyPortofolio/">
           <img src="https://img.shields.io/badge/Live_Demo-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Demo" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">Cinematic-Pipeline</h4>
+      <h4 align="center">FJ-Desktop</h4>
       <!-- Ganti gambar di sini -->
-      <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline">
-        <img src="./assets/cinematic-pipeline.png" width="100%" alt="Cinematic-Pipeline Preview" />
+      <a href="https://github.com/YoriSyahputra/FJ-Desktop">
+        <img src="./assets/fj-desktop.png" width="100%" alt="FJ-Desktop Preview" />
       </a>
-      <p>Asynchronous visual storyboard CLI powered by structured schema validation for automated AI-assisted media workflows.</p>
+      <p>Multi-OS native anti-gambling DNS sinkhole daemon &amp; Fyne desktop GUI with live monitoring and zero browser extensions.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-        <img src="https://img.shields.io/badge/Pydantic-0D1117?style=flat-square&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/Go-0D1117?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+        <img src="https://img.shields.io/badge/Fyne-0D1117?style=flat-square&logo=go&logoColor=38BDF8" alt="Fyne" />
+        <img src="https://img.shields.io/badge/DNS_Sinkhole-0D1117?style=flat-square&logo=cloudflare&logoColor=E6EDF3" alt="DNS Sinkhole" />
       </p>
       <p>
-        <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline">
+        <a href="https://github.com/YoriSyahputra/FJ-Desktop">
           <img src="https://img.shields.io/badge/Repository-161B22?style=flat-square&logo=github&logoColor=E6EDF3" alt="Repo" />
         </a>
-        <a href="https://github.com/YoriSyahputra/Cinematic-Pipeline#readme">
-          <img src="https://img.shields.io/badge/Docs_%2F_Demo-161B22?style=flat-square&logo=readthedocs&logoColor=38BDF8" alt="Demo" />
+        <a href="https://github.com/YoriSyahputra/FJ-Desktop/releases">
+          <img src="https://img.shields.io/badge/Demo_%2F_Release-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Demo" />
         </a>
       </p>
     </td>
@@ -155,7 +156,7 @@
 
 <br />
 
-- [**FJ-Desktop**](https://github.com/YoriSyahputra/FJ-Desktop) — Multi-OS native anti-gambling DNS sinkhole daemon &amp; Fyne GUI written in Go (zero browser extensions).
+- [**devport**](https://github.com/YoriSyahputra/devport) — Lightweight native Linux utility to detect, list, and terminate hung or orphaned dev server ports.
 - [**LazyVim-cheatsheet**](https://github.com/YoriSyahputra/LazyVim-cheatsheet) — Personal quick-reference keybindings and workflow guide for LazyVim.
 - [**MyPortofolio**](https://github.com/YoriSyahputra/MyPortofolio) — Personal developer portfolio hosted on GitHub Pages.
 
